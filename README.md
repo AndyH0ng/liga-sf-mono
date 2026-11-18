@@ -22,6 +22,9 @@ same weight, ✔ (U+2714) with `checkmark` and ✖ ✘ (U+2716, U+2718) with `xm
 which had none. × (U+00D7) stays SF Mono's. The symbols come from the private-use glyphs of
 `/Library/Fonts/SF-Pro-Text-*.otf` (`font-sf-pro` cask): `checkmark` U+100185, `xmark` U+100184.
 v1.0.1 is v1.0.0 with step 4 applied; v1.0.2 adds ✔, which v1.0.1 left to the fallback font.
+Check outlines scale proportionally with at least 5% side bearings on each side of the cell,
+keeping their existing vertical center. X outlines match the width, height and baseline placement of SF Mono ✗.
+Monospace advances, × and the Nerd Font icons are preserved.
 
 The scripts for steps 1–3 were never committed (a global gitignore excluded `build/`; `.gitignore` now
 re-includes it) and are lost; rebuild from v1.0.0's fonts until
