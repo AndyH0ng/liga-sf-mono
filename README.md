@@ -3,10 +3,9 @@
 SF Mono with ligatures assembled from SF Mono's own glyphs, the full Nerd Fonts glyph set,
 and the common Nerd icons redrawn from SF Symbols. Built locally from Apple fonts.
 
-**Keep this repository private.** SF Mono and SF Symbols are licensed by Apple; the built
-fonts must not be redistributed. The fonts are attached to private releases and installed with
-`brew install --cask andyh0ng/tap/font-liga-sf-mono-nerd-font` (needs `HOMEBREW_GITHUB_API_TOKEN`,
-e.g. `export HOMEBREW_GITHUB_API_TOKEN=$(gh auth token)`).
+Install with `brew install --cask andyh0ng/tap/font-liga-sf-mono-nerd-font`.
+
+> SF Mono and SF Symbols are Apple's. The owner chose to publish the built fonts anyway; use at your own risk.
 
 ## Build
 
